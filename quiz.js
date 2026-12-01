@@ -2,7 +2,7 @@
 
 // Array of question objects
 const quizQuestions = [
-  { question: "What is the capital of India?", answer: "Delhi" },
+  { question: "What is the capital of India?", answer: "New Delhi" },
   { question: "who is known as missile man of india?", answer: "Dr. A. P. J. Abdul Kalam" },
   { question: "What is 9 - 7?", answer: "2" },
   { question: "how many bones are present in human body?", answer: " 206" },
