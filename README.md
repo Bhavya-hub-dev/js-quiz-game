@@ -20,4 +20,5 @@ Arrays, objects, functions, `for` loop, `if-else`, string methods.
 
 ## Author
 Bhavyaraj Singh Mandloi
+
 B.Tech CSE Core, Section B, Roll No. 2601010201
