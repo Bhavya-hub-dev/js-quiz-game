@@ -5,7 +5,7 @@ const quizQuestions = [
   { question: "What is the capital of India?", answer: "New Delhi" },
   { question: "who is known as missile man of india?", answer: "Dr. A. P. J. Abdul Kalam" },
   { question: "What is 9 - 7?", answer: "2" },
-  { question: "how many bones are present in human body?", answer: " 206" },
+  { question: "how many bones are present in human body?", answer: "206" },
   { question: "Which language adds interactivity to web pages?", answer: "JavaScript" },
   { question: "What does RAM stand for?", answer: "Random Access Memory" },
   { question: "How many bits are there in one byte?", answer: "8" }
